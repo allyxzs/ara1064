@@ -1,0 +1,7 @@
+{
+  "bus_lane_km": 70,
+  "bike_lane_km": 85,
+  "congestion_charge": 12,
+  "base_trips_per_day": 85000,
+  "avg_trip_km": 6.2
+}
